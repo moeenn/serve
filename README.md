@@ -1,21 +1,21 @@
 ## Static file server
+
 A simple static file server.
 
+### Usage
 
-#### Usage
 ```bash
-Usage of serve:
-  -dir string
-        Directory to serve. (default ".")
-  -port int
-        Port to run file server on. (default 3000)
+Usage: serve [OPTIONS]
+
+Options:
+  -d, --dir <DIR>    [default: .]
+  -p, --port <PORT>  [default: 3000]
+  -h, --help         Print help
 ```
 
-#### Installation
-```bash
-# install directly from git.
-$ go install github.com/moeenn/serve@v1.0.0
+### Installation
 
-# manually build and install.
-$ make install
+```bash
+$ cargo build --release
+$ mv -v ./target/release/serve ~/.local/bin/
 ```
